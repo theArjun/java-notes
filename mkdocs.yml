@@ -79,7 +79,7 @@ plugins:
       include_dir: notes
 nav:
   - README.md
-  - Basics: 
+  - Basics:
       - introduction/README.md
       - Identifiers: introduction/IDENTIFIER.md
       - Literals: literals/README.md
@@ -88,12 +88,42 @@ nav:
       - Controls: controlStatements/README.md
       - Data Structures: dataStructures/README.md
       - Variables: variables/README.md
-  - Arrays: 
+  - Arrays:
       - Introduction: array/README.md
+      - Conventional Declaration: array/conventional/README.md
       - Matrix Representation: array/matrixRepresentation/README.md
       - Array Representation 01: array/arrayRepresentation01/README.md
       - Array Representation 02: array/arrayRepresentation02/README.md
       - Examples: array/extra.md
+  - OOP:
+      - Classes & Objects:
+        - Assigning Object Reference Variables: oop/classesObjects/simpleClass/AssigningObjectReferenceVariables/README.md
+        - Constructor: oop/classesObjects/constructor/README.md
+        - Access Modifiers: oop/classesObjects/accessModifiers/README.md
+        - Static: oop/classesObjects/static/README.md
+        - Final: oop/classesObjects/final/README.md
+        - Nested and Inner Class: oop/classesObjects/nestedInnerClass/README.md
+      - Inheritance:
+        - Introduction: oop/inheritance/README.md
+        - Super: oop/inheritance/super/README.md
+        - Method Overriding: oop/inheritance/methodOverRiding/README.md
+        - Dynamic Method Dispatch: oop/inheritance/methodOverRiding/DynamicMethodDispatch/README.md
+        - Abstract Class: oop/inheritance/AbstractClass/README.md
+        - Final with Inheritance: oop/inheritance/finalWithInheritance/README.md
+        - Interface: oop/inheritance/interface/README.md
+        - Extending Interfaces: oop/inheritance/interface/Extended/README.md
+        - Nested Interface: oop/inheritance/interface/NestedInterface/README.md
+      - Packages:
+        - Introduction: oop/usingPackage/README.md
+        - Setting CLASSPATH: oop/usingPackage/tuts/README.md
+  - Exceptions:
+      - Introduction: exception/README.md
+      - Built-in Exceptions: exception/builtIn/README.md
+      - Throw: exception/throw/README.md
+      - Throws: exception/throws/README.md
+      - Finally: exception/finally/README.md
+      - Nested Try: exception/NestedTry/README.md
+      - Chained Exceptions: exception/ChainedException/README.md
   - Applet:
       - Introduction: applet/README.md
       - Walk Through: applet/TUTORIAL.md
@@ -101,16 +131,66 @@ nav:
         - General: applet/EXAMPLES.md
         - Play Audio: applet/playingAudio/README.md
         - Display Image: applet/displayingImage/README.md
-
+  - Graphics:
+      - Introduction: graphics/README.md
+      - Geometry: graphics/geometry/README.md
+      - Color: graphics/color/README.md
+      - Color Constants: graphics/control/README.md
+      - Fonts: graphics/font/README.md
+      - Font Metrics: graphics/font/fontMetrics/README.md
+  - Events:
+      - Introduction: events/README.md
+      - Event Classes: events/EVENTCLASSES.md
+      - Sources of Events: events/EVENTLISTENERS.md
+      - Listeners:
+        - ActionListener: events/ActionListener/README.md
+        - AdjustmentListener: events/AdjustmentListener/README.md
+        - ComponentListener: events/ComponentListener/README.md
+        - ContainerListener: events/ContainerListener/README.md
+        - FocusListener: events/FocusListener/README.md
+        - ItemListener: events/ItemListener/README.md
+        - KeyListener: events/KeyListener/README.md
+        - MouseListener: events/MouseListener/README.md
+        - MouseMotionListener: events/MouseMotionListener/README.md
+        - MouseWheelListener: events/MouseWheelListener/README.md
+        - TextListener: events/TextListener/README.md
+        - WindowListener: events/WindowListener/README.md
+        - WindowFocusListener: events/WindowFocusListener/README.md
+      - Adapter Class: events/Adapter/README.md
+  - AWT:
+      - Introduction: AWT/README.md
+      - Adding and Removing Controls: AWT/CONTROLS.md
+      - Controls:
+        - Label: AWT/label/README.md
+        - Button: AWT/button/README.md
+        - Checkbox: AWT/CheckBox/README.md
+        - CheckboxGroup: AWT/checkBoxGroup/README.md
+        - Choice: AWT/choice/README.md
+        - List: AWT/list/README.md
+        - Scrollbar: AWT/scrollBar/README.md
+        - TextField: AWT/textField/README.md
+        - TextArea: AWT/textArea/README.md
+        - Closeable Frame: AWT/frame/closeAbleFrame/README.md
+      - Layouts:
+        - Introduction: AWT/layout/README.md
+        - FlowLayout: AWT/layout/flowLayout/README.md
+        - BorderLayout: AWT/layout/borderLayout/README.md
+        - GridLayout: AWT/layout/GridLayout/README.md
+        - GridBagLayout: AWT/layout/GridBagLayout/README.md
+        - CardLayout: AWT/layout/cardLayout/README.md
+  - Swing:
+      - AWT vs Swing: swing/DIFFERENCES.md
+      - Hierarchy: swing/HIERARCHY.md
+      - Components: swing/COMPONENTS.md
+      - Multicasting: swing/multiCasting/MULTICASTING.md
   - I/O:
       - Introduction: io/README.md
-      - File: 
+      - File:
         - Introduction: io/File/README.md
         - File CLI App: io/File/CLA/README.md
       - FileReader: io/FileReader/README.md
       - FileWriter: io/FileWriter/README.md
       - BufferedReader: io/BufferedReader/README.md
-      - BufferedWriter: io/BufferedWriter/README.md
       - BufferedWriter: io/BufferedWriter/README.md
       - PrintWriter: io/PrintWriter/README.md
       - More Examples: io/more-examples/README.md
@@ -120,16 +200,26 @@ nav:
       - InetAddress: networking/InetAddress/README.md
       - URLConnection: networking/URLConnection/README.md
       - HTTP URL Connection: networking/HTTPURLConnection/README.md
-      - Check Internet Conneciton: networking/checkInternetConnection/README.md
+      - Check Internet Connection: networking/checkInternetConnection/README.md
       - WHOIS Implementation: networking/whoisImplementation/README.md
-      - InetAddress: networking/InetAddress/README.md
       - Socket Programming:
         - Introduction: networking/SocketProgramming/README.md
-        - Server to Client Mesaging: networking/ServerToClient/README.md
-        - Client to Server Mesaging: networking/chatApplication/README.md
+        - Server to Client Messaging: networking/ServerToClient/README.md
+        - Client to Server Messaging: networking/chatApplication/README.md
         - Dual Connection: networking/dualConnection/README.md
         - Connection Less: networking/ConnectionLess/README.md
         - UDP Messaging: networking/UDPMessaging/README.md
+  - JDBC:
+      - Introduction: JDBC/README.md
+      - Features: JDBC/FEATURES.md
+      - ODBC vs JDBC: JDBC/DIFFERENCES.md
+      - JDBC Driver: JDBC/JDBCDriver.md
+      - Steps to Develop JDBC Application: JDBC/StepsToDevelopJDBCApplication.md
+      - Types of SQL Commands: JDBC/TypesOfSQLCommands.md
+      - Statement vs PreparedStatement: JDBC/DifferencesBetweenStatementAndPS.md
+      - SQL Injection: JDBC/SQLInjection.md
   - Exams:
+      - General Java Questions: general/README.md
       - Programming: exams/examQuestions/ProgrammingQuestions.md
       - General: exams/examQuestions/README.md
+      - Abstract Class vs Interface: exams/examAnswers/DBAbstractClassAndInterface.md
