@@ -1,5 +1,5 @@
 site_name: Java Notes
-site_url: https://github.com/thearjun/java-notes
+site_url: https://java.adhikariarjun.com.np/
 docs_dir: notes/
 theme:
   name: material
@@ -20,7 +20,7 @@ theme:
   icon:
     repo: fontawesome/brands/github
 
-copyright: Copyright &copy; 2020 Arjun Adhikari
+copyright: Copyright &copy; 2020 <a href="https://adhikariarjun.com.np/">Arjun Adhikari</a>
 repo_url: https://github.com/thearjun/java-notes
 repo_name: thearjun/java-notes
 edit_uri: "https://github.com/thearjun/java-notes/tree/master/notes/"
